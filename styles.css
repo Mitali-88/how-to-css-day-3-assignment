@@ -1,0 +1,329 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0d0d0d;
+    padding: 30px;
+}
+
+.card {
+    width: 350px;
+    height: 400px;
+    padding: 10px;
+    background-color: white;
+    border-radius: 12px;
+    margin-left: 400px;
+    border: 1px solid #e0e0e0;
+}
+
+.image-container {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.promoted {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: rgba(255, 255, 255, 0.8);
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.discount {
+    position: absolute;
+    top: 85%;
+    left: 0;
+
+    background-color: #007bff;
+    color: white;
+    font-size: 12px;
+    padding: 2px 4px;
+    border-radius: 0 4px 4px 0;
+}
+
+
+.time {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background: rgba(255, 255, 255, 0.9);
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.content {
+    padding: 12px;
+}
+
+.content h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.cuisine {
+    margin: 4px 0 10px;
+    color: gray;
+    font-size: 14px;
+}
+
+.safety {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    border-top: 1px solid #eee;
+    padding-top: 8px;
+}
+
+.badge {
+    background-color: #00b894;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 3px 5px;
+    border-radius: 3px;
+}
+
+.note {
+    color: #555;
+}
+
+/* second image */
+
+.banner {
+    position: relative;
+    width: 500px;
+    margin: 50px auto;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #000;
+}
+
+.banner img {
+    width: 100%;
+    height: 300px;
+}
+
+.banner-content {
+    margin-top: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    width: 100%;
+}
+
+.banner-content h2 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.banner-content p {
+    font-size: 0.9rem;
+    margin-top: 8px;
+    margin-bottom: 10px;
+    line-height: 1.4;
+
+}
+
+.banner-content button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    margin-bottom: 1px;
+    background: white;
+    color: black;
+    border: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+
+/* 3rd image */
+
+
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+    margin-left: 160px;
+}
+
+.hero-section img {
+    width: 65%;
+    height: 80%;
+    object-fit: cover;
+}
+
+
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 30%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    z-index: 2;
+    width: 90%;
+    max-width: 700px;
+}
+
+.hero-content .brand {
+    margin-top: 10px;
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    margin-top: 5px
+}
+
+.search-bar {
+    display: flex;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    align-items: center;
+    max-width: 500px;
+    height: 30px;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    margin-left: 130px;
+    margin-bottom: 50px;
+    margin-top: 20px
+}
+
+.search-bar .location {
+    padding: 0 8px;
+}
+
+.search-bar select {
+    font-size: 0.9rem;
+}
+
+.search-bar input {
+    padding: 8px;
+    font-size: 0.9rem;
+}
+
+
+.search-bar .location {
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    border-right: 1px solid #ccc;
+    background: white;
+}
+
+.search-bar .location-icon {
+    margin-right: 5px;
+    font-size: 1.2rem;
+}
+
+.search-bar select {
+    border: none;
+    background: transparent;
+    font-size: 1rem;
+    outline: none;
+}
+
+.search-bar input {
+    flex: 1;
+    border: none;
+    padding: 10px;
+    font-size: 1rem;
+    outline: none;
+}
+
+
+/* 4rth image */
+
+.outer-card {
+    background: #f3f2ef;
+    padding-right: 15px;
+    padding-left: 15px;
+    padding-top: 15px;
+    display: inline-block;
+   
+
+    margin-left: 400px;
+}
+
+
+.profile-card {
+    width: 300px;
+    background: white;
+    
+    overflow: hidden;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    position: relative;
+    border: 2px solid #ddd;
+     border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+
+.cover-image img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+
+.profile-image {
+    position: absolute;
+    top: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 4px solid white;
+    border-radius: 50%;
+    overflow: hidden;
+    width: 100px;
+    height: 100px;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Text info */
+.profile-info {
+    margin-top: 60px;
+    padding: 20px;
+}
+
+.profile-info h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.profile-info p {
+    margin: 5px 0 0;
+    color: gray;
+    font-size: 14px;
+}
